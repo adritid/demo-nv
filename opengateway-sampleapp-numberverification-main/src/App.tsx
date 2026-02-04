@@ -201,7 +201,7 @@ const App = () => {
     setIsSubmitting(true)
     setVerificationResult(undefined)
     setCallbackError(undefined)
-    const newRequestId = randomUUID()
+    const newRequestId = crypto.randomUUID()
     if (typeof window !== 'undefined') {
       window.localStorage.setItem(PHONE_STORAGE_KEY, trimmedPhone)
       window.localStorage.setItem(REQUEST_STORAGE_KEY, newRequestId)
